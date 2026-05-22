@@ -1,0 +1,20 @@
+# Compact sweep used to generate the assignment report results.
+base_config: configs/base.yaml
+sweep_root: runs/report_sweep
+
+grid:
+  mechanism: ["none", "laplace", "gaussian"]
+  epsilon_total: [50.0, 10.0]
+  clip_norm: [1.0]
+
+common_overrides:
+  fl.communication_rounds: 5
+  fl.total_clients: 8
+  fl.clients_per_round: 4
+  fl.local_epochs: 1
+  fl.local_batch_size: 64
+  data.subset_size: 4000
+  eval.eval_every: 1
+  privacy.delta_total: 1.0e-4
+
+keep_none_unique: true

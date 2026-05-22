@@ -1,0 +1,15 @@
+{
+  "mse": 0.3195004463195801,
+  "psnr": 4.955285763044531,
+  "ssim": -0.04137733927047966,
+  "label_correct": 1,
+  "label_true": 9,
+  "label_hat": 9,
+  "condition": "gaussian_eps50",
+  "mechanism": "gaussian",
+  "epsilon_total": 50.0,
+  "epsilon_round": 10.0,
+  "delta_round": 2e-05,
+  "noise_scale": 0.9399115633175066,
+  "final_match_loss": 0.9532496333122253
+}

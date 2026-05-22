@@ -1,0 +1,7 @@
+[2026-05-22 10:59:38] INFO Output directory: runs/report_sweep/laplace_eps50_clip1
+[2026-05-22 10:59:38] INFO Device: cpu
+[2026-05-22 10:59:38] INFO Round 1/5 | local_loss=2.0659 | test_acc=0.1601
+[2026-05-22 10:59:39] INFO Round 2/5 | local_loss=3.8953 | test_acc=0.1135
+[2026-05-22 10:59:39] INFO Round 3/5 | local_loss=2.3344 | test_acc=0.0958
+[2026-05-22 10:59:40] INFO Round 4/5 | local_loss=2.3099 | test_acc=0.0960
+[2026-05-22 10:59:41] INFO Round 5/5 | local_loss=2.3187 | test_acc=0.0821

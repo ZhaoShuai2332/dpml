@@ -1,0 +1,9 @@
+{
+  "mechanism": "laplace",
+  "rounds": 5,
+  "epsilon_total_target": 10.0,
+  "delta_total_target": 0.0,
+  "epsilon_round": 2.0,
+  "delta_round": 0.0,
+  "clip_norm": 1.0
+}

@@ -1,0 +1,38 @@
+seed: 42
+data:
+  dataset: mnist
+  data_dir: ./data
+  iid: true
+  alpha: 0.5
+  subset_size: 4000
+  batch_size: 64
+  num_workers: 0
+  normalize: true
+model:
+  name: lenet
+  num_classes: 10
+  in_channels: 1
+fl:
+  total_clients: 8
+  clients_per_round: 4
+  communication_rounds: 5
+  local_epochs: 1
+  local_batch_size: 64
+  client_lr: 0.05
+  server_lr: 1.0
+  optimizer: sgd
+  momentum: 0.9
+  weight_decay: 0.0
+privacy:
+  mechanism: laplace
+  epsilon_total: 10.0
+  delta_total: 0.0001
+  clip_norm: 1.0
+  composition: simple
+eval:
+  test_batch_size: 256
+  eval_every: 1
+output:
+  root: runs/report_sweep
+  run_name: laplace_eps10_clip1
+  save_checkpoint: true

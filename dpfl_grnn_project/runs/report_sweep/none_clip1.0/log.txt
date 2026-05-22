@@ -1,0 +1,7 @@
+[2026-05-22 10:59:34] INFO Output directory: runs/report_sweep/none_clip1.0
+[2026-05-22 10:59:34] INFO Device: cpu
+[2026-05-22 10:59:35] INFO Round 1/5 | local_loss=2.0659 | test_acc=0.5217
+[2026-05-22 10:59:36] INFO Round 2/5 | local_loss=0.9867 | test_acc=0.8070
+[2026-05-22 10:59:36] INFO Round 3/5 | local_loss=0.4219 | test_acc=0.8857
+[2026-05-22 10:59:37] INFO Round 4/5 | local_loss=0.3069 | test_acc=0.9207
+[2026-05-22 10:59:38] INFO Round 5/5 | local_loss=0.2208 | test_acc=0.9157

@@ -1,0 +1,55 @@
+# =============================================================================
+# Base configuration for one DP-FL run on MNIST with LeNet
+# =============================================================================
+# All numeric values can be overridden from the command line, e.g.
+#   python -m scripts.train_dpfl --config configs/base.yaml \
+#          --override privacy.mechanism=gaussian privacy.epsilon_total=20
+# =============================================================================
+
+seed: 42
+
+data:
+  dataset: mnist
+  data_dir: ./data
+  iid: true                  # if false, use Dirichlet non-IID split
+  alpha: 0.5                 # Dirichlet concentration parameter
+  subset_size: 0             # 0 = full MNIST. >0 keeps a deterministic subset
+                             # of this many *training* samples (useful for smoke tests)
+  batch_size: 64             # local SGD batch size (also fl.local_batch_size)
+  num_workers: 0             # torch DataLoader workers
+  normalize: true
+
+model:
+  name: lenet
+  num_classes: 10
+  in_channels: 1
+
+fl:
+  total_clients: 20
+  clients_per_round: 5
+  communication_rounds: 30
+  local_epochs: 1
+  local_batch_size: 64
+  client_lr: 0.05
+  server_lr: 1.0
+  optimizer: sgd             # sgd | adam
+  momentum: 0.9
+  weight_decay: 0.0
+
+privacy:
+  mechanism: none            # none | laplace | gaussian
+  epsilon_total: 50.0        # total privacy budget over all rounds
+  delta_total: 1.0e-4        # only used by gaussian
+  clip_norm: 1.0             # C1 for laplace, C2 for gaussian
+  # If true the accountant uses simple composition. (Only option implemented;
+  # left explicit for clarity.)
+  composition: simple
+
+eval:
+  test_batch_size: 256
+  eval_every: 1              # evaluate on the test set every N rounds
+
+output:
+  root: runs
+  run_name: base
+  save_checkpoint: true

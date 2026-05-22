@@ -1,0 +1,60 @@
+# =============================================================================
+# GRNN gradient-inversion attack configuration
+# =============================================================================
+
+seed: 1234
+
+data:
+  dataset: mnist
+  data_dir: ./data
+  victim_index: 7            # which sample in the test set to attack
+  batch_size: 1              # single-sample attack (standard GRNN setting)
+  normalize: true
+
+model:
+  name: lenet
+  num_classes: 10
+  in_channels: 1
+  # The attack assumes the server has the same global θ the client started from.
+  # If empty, we instantiate a freshly initialised LeNet (most informative case
+  # — gradients are large and revealing). Otherwise the path to a checkpoint.
+  init_checkpoint: ""
+
+attack:
+  # Conditions to try. For every mechanism we run all listed epsilon_totals.
+  # R is the number of rounds used to derive epsilon_round via simple comp.
+  rounds_for_comp: 30
+  delta_total: 1.0e-4
+  clip_norm: 1.0
+  conditions:
+    - mechanism: none
+      epsilon_total: 0.0     # ignored
+    - mechanism: laplace
+      epsilon_total: 200.0
+    - mechanism: laplace
+      epsilon_total: 50.0
+    - mechanism: laplace
+      epsilon_total: 10.0
+    - mechanism: gaussian
+      epsilon_total: 200.0
+    - mechanism: gaussian
+      epsilon_total: 50.0
+    - mechanism: gaussian
+      epsilon_total: 10.0
+
+grnn:
+  latent_dim: 100
+  num_classes: 10
+  generator_lr: 0.001
+  iterations: 1500
+  cosine_weight: 1.0
+  mse_weight: 0.0
+  tv_weight: 0.0001
+  label_entropy_weight: 0.0
+  # restart_count: number of generator re-initialisations; we keep the best run.
+  restart_count: 2
+  log_every: 100
+
+output:
+  root: runs/grnn_attack
+  run_name: default

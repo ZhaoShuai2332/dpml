@@ -1,0 +1,53 @@
+[sweep] planning 5 runs into runs/report_sweep
+  - mechanism=none     eps=50     clip=1.0
+  - mechanism=laplace  eps=50     clip=1.0
+  - mechanism=laplace  eps=10     clip=1.0
+  - mechanism=gaussian eps=50     clip=1.0
+  - mechanism=gaussian eps=10     clip=1.0
+
+[sweep] running none_clip1.0
+[2026-05-22 10:59:34] INFO Output directory: runs/report_sweep/none_clip1.0
+[2026-05-22 10:59:34] INFO Device: cpu
+[2026-05-22 10:59:35] INFO Round 1/5 | local_loss=2.0659 | test_acc=0.5217
+[2026-05-22 10:59:36] INFO Round 2/5 | local_loss=0.9867 | test_acc=0.8070
+[2026-05-22 10:59:36] INFO Round 3/5 | local_loss=0.4219 | test_acc=0.8857
+[2026-05-22 10:59:37] INFO Round 4/5 | local_loss=0.3069 | test_acc=0.9207
+[2026-05-22 10:59:38] INFO Round 5/5 | local_loss=0.2208 | test_acc=0.9157
+
+[sweep] running laplace_eps50_clip1
+[2026-05-22 10:59:38] INFO Output directory: runs/report_sweep/laplace_eps50_clip1
+[2026-05-22 10:59:38] INFO Device: cpu
+[2026-05-22 10:59:38] INFO Round 1/5 | local_loss=2.0659 | test_acc=0.1601
+[2026-05-22 10:59:39] INFO Round 2/5 | local_loss=3.8953 | test_acc=0.1135
+[2026-05-22 10:59:39] INFO Round 3/5 | local_loss=2.3344 | test_acc=0.0958
+[2026-05-22 10:59:40] INFO Round 4/5 | local_loss=2.3099 | test_acc=0.0960
+[2026-05-22 10:59:41] INFO Round 5/5 | local_loss=2.3187 | test_acc=0.0821
+
+[sweep] running laplace_eps10_clip1
+[2026-05-22 10:59:41] INFO Output directory: runs/report_sweep/laplace_eps10_clip1
+[2026-05-22 10:59:41] INFO Device: cpu
+[2026-05-22 10:59:41] INFO Round 1/5 | local_loss=2.0659 | test_acc=0.0907
+[2026-05-22 10:59:42] INFO Round 2/5 | local_loss=272071485011117717884789325824.0000 | test_acc=0.1010
+[2026-05-22 10:59:42] INFO Round 3/5 | local_loss=199224549472196820992.0000 | test_acc=0.0892
+[2026-05-22 10:59:43] INFO Round 4/5 | local_loss=2.4964 | test_acc=0.1135
+[2026-05-22 10:59:44] INFO Round 5/5 | local_loss=2.4807 | test_acc=0.0958
+
+[sweep] running gaussian_eps50_clip1
+[2026-05-22 10:59:44] INFO Output directory: runs/report_sweep/gaussian_eps50_clip1
+[2026-05-22 10:59:44] INFO Device: cpu
+[2026-05-22 10:59:44] INFO Round 1/5 | local_loss=2.0659 | test_acc=0.1231
+[2026-05-22 10:59:45] INFO Round 2/5 | local_loss=nan | test_acc=0.0980
+[2026-05-22 10:59:46] INFO Round 3/5 | local_loss=nan | test_acc=0.0980
+[2026-05-22 10:59:46] INFO Round 4/5 | local_loss=nan | test_acc=0.0980
+[2026-05-22 10:59:47] INFO Round 5/5 | local_loss=nan | test_acc=0.0980
+
+[sweep] running gaussian_eps10_clip1
+[2026-05-22 10:59:47] INFO Output directory: runs/report_sweep/gaussian_eps10_clip1
+[2026-05-22 10:59:47] INFO Device: cpu
+[2026-05-22 10:59:47] INFO Round 1/5 | local_loss=2.0659 | test_acc=0.1216
+[2026-05-22 10:59:48] INFO Round 2/5 | local_loss=nan | test_acc=0.0980
+[2026-05-22 10:59:49] INFO Round 3/5 | local_loss=nan | test_acc=0.0980
+[2026-05-22 10:59:49] INFO Round 4/5 | local_loss=nan | test_acc=0.0980
+[2026-05-22 10:59:50] INFO Round 5/5 | local_loss=nan | test_acc=0.0980
+
+[sweep] summary written to runs/report_sweep/summary.csv

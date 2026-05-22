@@ -1,0 +1,15 @@
+{
+  "mse": 0.10826569050550461,
+  "psnr": 9.655091512502983,
+  "ssim": 0.25549210292437924,
+  "label_correct": 1,
+  "label_true": 9,
+  "label_hat": 9,
+  "condition": "no_dp",
+  "mechanism": "none",
+  "epsilon_total": "",
+  "epsilon_round": "",
+  "delta_round": "",
+  "noise_scale": 0.0,
+  "final_match_loss": 0.07247404009103775
+}

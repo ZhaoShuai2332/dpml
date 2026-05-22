@@ -1,0 +1,28 @@
+# =============================================================================
+# Sweep configuration: cartesian product over (mechanism, epsilon_total, clip)
+# Used by scripts/run_sweep.py
+# =============================================================================
+
+# Path to the base experiment config that defines everything not swept over.
+base_config: configs/base.yaml
+
+# Output root for the sweep (one subfolder per combination).
+sweep_root: runs/sweep_eps
+
+# Each item below is itself a list. The sweep takes the cartesian product.
+grid:
+  mechanism:    ["none", "laplace", "gaussian"]
+  epsilon_total: [200.0, 100.0, 50.0, 20.0, 10.0, 5.0]
+  clip_norm:    [0.5, 1.0, 2.0]
+
+# Overrides applied to every run inside the sweep (saves time vs. full config).
+common_overrides:
+  fl.communication_rounds: 30
+  fl.total_clients: 20
+  fl.clients_per_round: 5
+  privacy.delta_total: 1.0e-4
+
+# `none` runs are still executed once per clip_norm × epsilon_total combination
+# would be wasteful — keep_none_unique drops duplicates so the no-DP baseline is
+# trained exactly once.
+keep_none_unique: true

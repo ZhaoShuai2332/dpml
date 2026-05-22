@@ -1,0 +1,6 @@
+mechanism,epsilon_total,clip_norm,run_dir,final_test_acc,final_test_loss,eps_round,delta_round,noise_scale,status
+none,,1.0,runs/report_sweep/none_clip1.0,0.9157,0.26105723133683206,inf,0.0,,ok
+laplace,50.0,1.0,runs/report_sweep/laplace_eps50_clip1,0.0821,5.306383895111084,10.0,0.0,,ok
+laplace,10.0,1.0,runs/report_sweep/laplace_eps10_clip1,0.0958,4741995234.0992,2.0,0.0,,ok
+gaussian,50.0,1.0,runs/report_sweep/gaussian_eps50_clip1,0.098,nan,10.0,2e-05,,ok
+gaussian,10.0,1.0,runs/report_sweep/gaussian_eps10_clip1,0.098,nan,2.0,2e-05,,ok

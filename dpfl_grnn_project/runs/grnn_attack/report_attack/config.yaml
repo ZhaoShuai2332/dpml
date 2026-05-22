@@ -1,0 +1,41 @@
+seed: 1234
+data:
+  dataset: mnist
+  data_dir: ./data
+  victim_index: 7
+  batch_size: 1
+  normalize: true
+model:
+  name: lenet
+  num_classes: 10
+  in_channels: 1
+  init_checkpoint: ''
+attack:
+  rounds_for_comp: 5
+  delta_total: 0.0001
+  clip_norm: 1.0
+  conditions:
+  - mechanism: none
+    epsilon_total: 0.0
+  - mechanism: laplace
+    epsilon_total: 50.0
+  - mechanism: laplace
+    epsilon_total: 10.0
+  - mechanism: gaussian
+    epsilon_total: 50.0
+  - mechanism: gaussian
+    epsilon_total: 10.0
+grnn:
+  latent_dim: 64
+  num_classes: 10
+  generator_lr: 0.001
+  iterations: 300
+  cosine_weight: 1.0
+  mse_weight: 0.0
+  tv_weight: 0.0001
+  label_entropy_weight: 0.0
+  restart_count: 1
+  log_every: 50
+output:
+  root: runs/grnn_attack
+  run_name: report_attack

@@ -1,0 +1,56 @@
+# Python / local environment
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+
+# Virtual environments and local caches
+.venv/
+venv/
+env/
+dpfl_grnn_project/.venv/
+dpfl_grnn_project/.cache/
+
+# Datasets and heavyweight generated artifacts
+data/
+dpfl_grnn_project/data/
+*.pt
+*.pth
+*.ckpt
+
+# Archives and mounted scratch/output folders
+*.zip
+*.tar.gz
+mnt/
+
+# Duplicate flattened project files at repo root.
+# The runnable project lives under dpfl_grnn_project/.
+/README.md
+/__init__.py
+/accountant.py
+/base.yaml
+/client.py
+/clipping.py
+/data.py
+/fedavg.py
+/grnn.py
+/grnn_attack.yaml
+/lenet.py
+/logging_utils.py
+/losses.py
+/mechanisms.py
+/metrics.py
+/noise_formulas.py
+/plot_results.py
+/requirements.txt
+/run_grnn_attack.py
+/run_sweep.py
+/server.py
+/sweep_eps.yaml
+/test_privacy_accountant.py
+/test_shapes.py
+/train_dpfl.py
+/utils.py
+/visualization.py

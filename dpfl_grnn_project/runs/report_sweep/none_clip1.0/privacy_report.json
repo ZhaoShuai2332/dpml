@@ -1,0 +1,9 @@
+{
+  "mechanism": "none",
+  "rounds": 5,
+  "epsilon_total_target": 1.0,
+  "delta_total_target": 0.0,
+  "epsilon_round": Infinity,
+  "delta_round": 0.0,
+  "clip_norm": 1.0
+}

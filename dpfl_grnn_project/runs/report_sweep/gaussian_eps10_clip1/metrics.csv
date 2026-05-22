@@ -1,0 +1,6 @@
+round,avg_local_loss,mean_pre_clip_norm,mean_post_clip_norm,noise_scale,epsilon_spent,delta_spent,test_loss,test_acc
+1,2.065910696744919,0.6899683550000191,0.602078951895237,4.699557816587533,2.0,2e-05,6785717.28,0.1216
+2,nan,nan,nan,4.699557816587533,4.0,4e-05,nan,0.098
+3,nan,nan,nan,4.699557816587533,6.0,6.000000000000001e-05,nan,0.098
+4,nan,nan,nan,4.699557816587533,8.0,8e-05,nan,0.098
+5,nan,nan,nan,4.699557816587533,10.0,0.0001,nan,0.098

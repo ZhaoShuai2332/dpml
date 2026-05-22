@@ -1,0 +1,15 @@
+{
+  "mse": 0.34182068705558777,
+  "psnr": 4.662016681981957,
+  "ssim": 0.005284279355295014,
+  "label_correct": 0,
+  "label_true": 9,
+  "label_hat": 4,
+  "condition": "laplace_eps50",
+  "mechanism": "laplace",
+  "epsilon_total": 50.0,
+  "epsilon_round": 10.0,
+  "delta_round": "",
+  "noise_scale": 0.2,
+  "final_match_loss": 0.957648515701294
+}

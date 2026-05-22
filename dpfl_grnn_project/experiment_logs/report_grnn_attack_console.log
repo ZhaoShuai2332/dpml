@@ -1,0 +1,43 @@
+Matplotlib is building the font cache; this may take a moment.
+[2026-05-22 11:00:22] INFO Victim sample index=7, label=9
+[2026-05-22 11:00:22] INFO Raw gradient: dim=44426, ||g||_2=1.7788, ||g||_1=128.4784
+[2026-05-22 11:00:22] INFO --- condition: no_dp ---
+[2026-05-22 11:00:23] INFO     [restart 0] iter 50: loss=0.08424
+[2026-05-22 11:00:23] INFO     [restart 0] iter 100: loss=0.07299
+[2026-05-22 11:00:23] INFO     [restart 0] iter 150: loss=0.07084
+[2026-05-22 11:00:23] INFO     [restart 0] iter 200: loss=0.05742
+[2026-05-22 11:00:23] INFO     [restart 0] iter 250: loss=0.07079
+[2026-05-22 11:00:23] INFO     [restart 0] iter 300: loss=0.07247
+[2026-05-22 11:00:24] INFO --- condition: laplace_eps50 ---
+[2026-05-22 11:00:24] INFO   eps_round=10 delta_round=0 clip=1.0 noise=0.2 ||g||_pre=128.478 ||g||_post=1.000
+[2026-05-22 11:00:24] INFO     [restart 0] iter 50: loss=0.9653
+[2026-05-22 11:00:24] INFO     [restart 0] iter 100: loss=0.9584
+[2026-05-22 11:00:24] INFO     [restart 0] iter 150: loss=0.9632
+[2026-05-22 11:00:24] INFO     [restart 0] iter 200: loss=0.9612
+[2026-05-22 11:00:24] INFO     [restart 0] iter 250: loss=0.9611
+[2026-05-22 11:00:25] INFO     [restart 0] iter 300: loss=0.9576
+[2026-05-22 11:00:25] INFO --- condition: laplace_eps10 ---
+[2026-05-22 11:00:25] INFO   eps_round=2 delta_round=0 clip=1.0 noise=1 ||g||_pre=128.478 ||g||_post=1.000
+[2026-05-22 11:00:25] INFO     [restart 0] iter 50: loss=0.9625
+[2026-05-22 11:00:25] INFO     [restart 0] iter 100: loss=0.9594
+[2026-05-22 11:00:25] INFO     [restart 0] iter 150: loss=0.9578
+[2026-05-22 11:00:25] INFO     [restart 0] iter 200: loss=0.9558
+[2026-05-22 11:00:26] INFO     [restart 0] iter 250: loss=0.9572
+[2026-05-22 11:00:26] INFO     [restart 0] iter 300: loss=0.9549
+[2026-05-22 11:00:26] INFO --- condition: gaussian_eps50 ---
+[2026-05-22 11:00:26] INFO   eps_round=10 delta_round=2e-05 clip=1.0 noise=0.9399 ||g||_pre=1.779 ||g||_post=1.000
+[2026-05-22 11:00:26] INFO     [restart 0] iter 50: loss=0.9652
+[2026-05-22 11:00:26] INFO     [restart 0] iter 100: loss=0.9612
+[2026-05-22 11:00:26] INFO     [restart 0] iter 150: loss=0.954
+[2026-05-22 11:00:26] INFO     [restart 0] iter 200: loss=0.9532
+[2026-05-22 11:00:27] INFO     [restart 0] iter 250: loss=0.9529
+[2026-05-22 11:00:27] INFO     [restart 0] iter 300: loss=0.9532
+[2026-05-22 11:00:27] INFO --- condition: gaussian_eps10 ---
+[2026-05-22 11:00:27] INFO   eps_round=2 delta_round=2e-05 clip=1.0 noise=4.7 ||g||_pre=1.779 ||g||_post=1.000
+[2026-05-22 11:00:27] INFO     [restart 0] iter 50: loss=0.9675
+[2026-05-22 11:00:27] INFO     [restart 0] iter 100: loss=0.9613
+[2026-05-22 11:00:27] INFO     [restart 0] iter 150: loss=0.9587
+[2026-05-22 11:00:28] INFO     [restart 0] iter 200: loss=0.9569
+[2026-05-22 11:00:28] INFO     [restart 0] iter 250: loss=0.9563
+[2026-05-22 11:00:28] INFO     [restart 0] iter 300: loss=0.9595
+[2026-05-22 11:00:28] INFO All conditions done. Output dir: runs/grnn_attack/report_attack

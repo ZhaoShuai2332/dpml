@@ -1,0 +1,9 @@
+{
+  "mechanism": "gaussian",
+  "rounds": 5,
+  "epsilon_total_target": 50.0,
+  "delta_total_target": 0.0001,
+  "epsilon_round": 10.0,
+  "delta_round": 2e-05,
+  "clip_norm": 1.0
+}
